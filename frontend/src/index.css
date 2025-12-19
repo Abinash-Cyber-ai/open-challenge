@@ -229,3 +229,13 @@ code {
   cursor: pointer;
   color: #666;
 }
+/* Dark mode styles */
+body.dark {
+  background-color: #121212;
+  color: #ffffff;
+}
+
+body.dark a {
+  color: #90caf9;
+}
+
